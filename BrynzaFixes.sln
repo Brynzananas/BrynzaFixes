@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BrynzaFixes", "BrynzaFixes\BrynzaFixes.csproj", "{74C56B83-C995-488B-9EED-93DCCE2BAFBA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BrynzaFixesPatcher", "BrynzaFixesPatcher\BrynzaFixesPatcher.csproj", "{F9F5CFB8-70CA-4411-895F-B395BFB5552D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{74C56B83-C995-488B-9EED-93DCCE2BAFBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74C56B83-C995-488B-9EED-93DCCE2BAFBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74C56B83-C995-488B-9EED-93DCCE2BAFBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74C56B83-C995-488B-9EED-93DCCE2BAFBA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F9F5CFB8-70CA-4411-895F-B395BFB5552D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9F5CFB8-70CA-4411-895F-B395BFB5552D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9F5CFB8-70CA-4411-895F-B395BFB5552D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9F5CFB8-70CA-4411-895F-B395BFB5552D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EDF66F1D-20EF-4000-A2BB-89D167E9F17F}
+	EndGlobalSection
+EndGlobal
