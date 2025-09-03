@@ -16,16 +16,19 @@ internal static class BrynzaFixesPatcher
     }
     public static void Patch(AssemblyDefinition assembly)
     {
-        TypeDefinition enterReload = assembly.MainModule.GetType("EntityStates.Bandit2.Weapon.EnterReload");
-        TypeDefinition reload = assembly.MainModule.GetType("EntityStates.Bandit2.Weapon.Reload");
         TypeDefinition baseSkillState = assembly.MainModule.GetType("EntityStates.BaseSkillState");
-        if (reload != null)
+        if (baseSkillState != null)
         {
-            reload.BaseType = baseSkillState;
-        }
-        if (enterReload != null)
-        {
-            enterReload.BaseType = baseSkillState;
+            TypeDefinition enterReload = assembly.MainModule.GetType("EntityStates.Bandit2.Weapon.EnterReload");
+            TypeDefinition reload = assembly.MainModule.GetType("EntityStates.Bandit2.Weapon.Reload");
+            if (reload != null)
+            {
+                reload.BaseType = baseSkillState;
+            }
+            if (enterReload != null)
+            {
+                enterReload.BaseType = baseSkillState;
+            }
         }
     }
 }
